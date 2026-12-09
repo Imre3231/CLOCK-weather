@@ -1,0 +1,4 @@
+read_verilog async_fifo_bb.v
+read_verilog ../CLOCK.v
+synth_xilinx -family xc6s -top CLOCK
+tee -o stat.txt stat
